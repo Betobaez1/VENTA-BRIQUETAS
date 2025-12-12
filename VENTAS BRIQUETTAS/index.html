@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Briquetas Carbon Vivo</title>
+    <style>
+        /* FUENTES Y RESET */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #111; /* Fondo oscuro */
+            color: #f2f2f2;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            text-align: center;
+            padding: 40px 20px 20px 20px;
+        }
+
+        header h1 {
+            color: #f4c542; /* Dorado */
+            font-size: 2.8em;
+            margin-bottom: 20px;
+        }
+
+        .header-img {
+            width: 400px;
+            max-width: 90%;
+            height: auto;
+            border-radius: 12px;
+            border: 3px solid #444;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.6);
+        }
+
+        /* CONTENEDOR PRINCIPAL */
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 40px auto;
+        }
+
+        section {
+            background-color: #1a1a1a;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+        }
+
+        section h2 {
+            color: #f4c542;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+
+        section ul {
+            list-style: none;
+        }
+
+        section ul li {
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        section ul li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #4CAF50; /* Verde brillante para viñetas */
+        }
+
+        /* BOTÓN CONTACTO */
+        .cta {
+            display: inline-block;
+            background: #4CAF50;
+            color: white;
+            padding: 14px 25px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 18px;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .cta:hover {
+            background: #43a047;
+            transform: translateY(-2px);
+        }
+
+        /* TEXTO CONTACTO */
+        .contacto p {
+            margin-bottom: 10px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2em;
+            }
+            .header-img {
+                width: 90%;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Briquetas Carbon Vivo</h1>
+    <img src="foto.jpg" alt="Briquetas Carbon Vivo" class="header-img">
+</header>
+
+<div class="container">
+
+    <section class="beneficios">
+        <h2>¿Por qué usar nuestras briquetas?</h2>
+        <ul>
+            <li>🔥 Alto poder calorífico: más duración que la leña común.</li>
+            <li>🌱 100% ecológicas: menor emisión de humo y material particulado.</li>
+            <li>💰 Mayor rendimiento: ahorras en cada uso.</li>
+            <li>👍 Producto uniforme, seco y listo para usar.</li>
+            <li>🚚 Entregas rápidas en tu ciudad por temporada.</li>
+        </ul>
+    </section>
+
+    <section class="caracteristicas">
+        <h2>Presentaciones disponibles</h2>
+        <ul>
+            <li>Briquetas de alta compactación, diámetro estándar.</li>
+            <li>Sacos de 10 kg, 20 kg y 30 kg.</li>
+            <li>Descuentos por volumen para restaurantes, asaderos y panaderías.</li>
+        </ul>
+    </section>
+
+    <section class="contacto">
+        <h2>Contacto y pedidos</h2>
+        <p><strong>Carbon Vivo Ecobriquettes S.A.S.</strong></p>
+        <p>📞 3214354082 · 3115894825</p>
+        <p>📍 Entregas inmediatas en Bucaramanga y pago contra entrega</p>
+        <a class="cta" href="https://wa.me/573214354082" target="_blank">💬 Hacer Pedido por WhatsApp</a>
+    </section>
+
+</div>
+
+</body>
+</html>
